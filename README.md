@@ -155,14 +155,6 @@ void registrarProducto(int codigos[], int cantidades[], int& cantidadItemsRegist
   ```
 </details>
 
-#### Constantes
-Las constantes se definen con valores inmutables:
-
-```cpp
-const int PRECIO_TINTO = 1500;
-const double DESCUENTO_ESTUDIANTE = 0.10;
-```
-
 #### Declaración vs. Implementación
 
 En C++ es común separar lo que hace una función (declaración) de cómo lo hace (implementación):
